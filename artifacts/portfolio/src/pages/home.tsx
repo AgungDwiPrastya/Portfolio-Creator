@@ -87,7 +87,7 @@ export default function Home() {
 
       {/* Hero Section */}
       <section id="home" className="min-h-[100dvh] flex items-center pt-20 relative z-10">
-        <div className="container mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="container mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-16 items-center">
           <motion.div 
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
@@ -135,63 +135,65 @@ export default function Home() {
             </div>
           </motion.div>
 
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-            className="relative hidden lg:block"
+            className="hidden lg:flex flex-col items-center gap-4 pt-8"
           >
-            {/* Animated glow rings behind the photo */}
-            <motion.div
-              animate={{ rotate: 360 }}
-              transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-              className="absolute inset-0 rounded-2xl"
-              style={{ background: "conic-gradient(from 0deg, transparent 70%, rgba(59,130,246,0.6) 80%, transparent 90%)", filter: "blur(8px)", zIndex: 0 }}
-            />
-            <motion.div
-              animate={{ rotate: -360 }}
-              transition={{ duration: 14, repeat: Infinity, ease: "linear" }}
-              className="absolute -inset-1 rounded-2xl"
-              style={{ background: "conic-gradient(from 180deg, transparent 70%, rgba(99,102,241,0.45) 80%, transparent 90%)", filter: "blur(12px)", zIndex: 0 }}
-            />
-
-            <div className="aspect-[4/5] rounded-2xl overflow-hidden relative group z-10" style={{ boxShadow: "0 0 40px rgba(59,130,246,0.25), 0 0 80px rgba(59,130,246,0.1)", border: "1px solid rgba(59,130,246,0.3)" }}>
-              {/* Hover colour overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#050d1a]/70 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500 z-10"></div>
-              {/* Blue tint overlay for cinematic feel */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-blue-900/30 to-indigo-900/10 mix-blend-multiply z-10"></div>
-              <img
-                src={profilePhoto}
-                alt="Agung Dwi Prastyo"
-                className="w-full h-full object-cover object-top scale-100 group-hover:scale-105 transition-transform duration-700 ease-out"
-                data-testid="img-profile-hero"
+            {/* Photo container — constrained width */}
+            <div className="relative w-[260px]">
+              {/* Animated glow rings */}
+              <motion.div
+                animate={{ rotate: 360 }}
+                transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+                className="absolute inset-0 rounded-2xl pointer-events-none"
+                style={{ background: "conic-gradient(from 0deg, transparent 70%, rgba(59,130,246,0.6) 80%, transparent 90%)", filter: "blur(8px)", zIndex: 0 }}
               />
-              {/* Bottom name badge */}
-              <div className="absolute bottom-4 left-4 right-4 z-20">
-                <div className="px-4 py-2 rounded-xl text-xs text-blue-300 tracking-widest uppercase font-semibold" style={{ background: "rgba(5,13,26,0.7)", backdropFilter: "blur(10px)", border: "1px solid rgba(59,130,246,0.2)" }}>
-                  Agung Dwi Prastyo
+              <motion.div
+                animate={{ rotate: -360 }}
+                transition={{ duration: 14, repeat: Infinity, ease: "linear" }}
+                className="absolute -inset-1 rounded-2xl pointer-events-none"
+                style={{ background: "conic-gradient(from 180deg, transparent 70%, rgba(99,102,241,0.45) 80%, transparent 90%)", filter: "blur(12px)", zIndex: 0 }}
+              />
+
+              <div className="aspect-[3/4] rounded-2xl overflow-hidden relative group z-10" style={{ boxShadow: "0 0 30px rgba(59,130,246,0.25), 0 0 60px rgba(59,130,246,0.08)", border: "1px solid rgba(59,130,246,0.3)" }}>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#050d1a]/60 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity duration-500 z-10"></div>
+                <div className="absolute inset-0 bg-gradient-to-tr from-blue-900/20 to-transparent mix-blend-multiply z-10"></div>
+                <img
+                  src={profilePhoto}
+                  alt="Agung Dwi Prastyo"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+                  data-testid="img-profile-hero"
+                />
+                {/* Bottom name badge */}
+                <div className="absolute bottom-3 left-3 right-3 z-20">
+                  <div className="px-3 py-1.5 rounded-lg text-[10px] text-blue-300 tracking-widest uppercase font-semibold" style={{ background: "rgba(5,13,26,0.75)", backdropFilter: "blur(10px)", border: "1px solid rgba(59,130,246,0.2)" }}>
+                    Agung Dwi Prastyo
+                  </div>
                 </div>
               </div>
             </div>
-            
-            {/* Decorative elements */}
-            <div className="absolute -bottom-6 -left-6 glass-card p-4 rounded-xl flex items-center gap-4">
-              <div className="w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400">
-                <Terminal size={20} />
+
+            {/* Decorative badges — below the photo, side by side */}
+            <div className="flex gap-3 w-[260px]">
+              <div className="flex-1 glass-card p-3 rounded-xl flex items-center gap-2">
+                <div className="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 shrink-0">
+                  <Terminal size={15} />
+                </div>
+                <div>
+                  <p className="text-xs font-bold text-white leading-none">Full Stack</p>
+                  <p className="text-[10px] text-slate-400 mt-0.5">Developer</p>
+                </div>
               </div>
-              <div>
-                <p className="text-sm font-bold text-white">Full Stack</p>
-                <p className="text-xs text-slate-400">Developer</p>
-              </div>
-            </div>
-            
-            <div className="absolute -top-6 -right-6 glass-card p-4 rounded-xl flex items-center gap-4">
-              <div className="w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400">
-                <PenTool size={20} />
-              </div>
-              <div>
-                <p className="text-sm font-bold text-white">Creative</p>
-                <p className="text-xs text-slate-400">Designer</p>
+              <div className="flex-1 glass-card p-3 rounded-xl flex items-center gap-2">
+                <div className="w-8 h-8 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 shrink-0">
+                  <PenTool size={15} />
+                </div>
+                <div>
+                  <p className="text-xs font-bold text-white leading-none">Creative</p>
+                  <p className="text-[10px] text-slate-400 mt-0.5">Designer</p>
+                </div>
               </div>
             </div>
           </motion.div>
