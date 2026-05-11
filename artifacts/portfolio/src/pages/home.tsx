@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Menu, X, Code, PenTool, Brain, Calendar, Terminal, Network, Search, ArrowRight, ExternalLink, Linkedin } from "lucide-react";
 import { SiPython, SiCisco, SiGithub, SiWhatsapp, SiGmail } from "react-icons/si";
+import profilePhoto from "@assets/SAVE_20260509_104553.jpg_1778465322797.jpeg";
 
 const navItems = ["Home", "About", "Skills", "Experience", "Certifications", "Contact"];
 
@@ -140,16 +141,36 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
             className="relative hidden lg:block"
           >
-            <div className="aspect-[4/5] rounded-2xl glass-card overflow-hidden relative group">
-              <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              {/* Using a placeholder visual that fits the aesthetic */}
-              <div className="w-full h-full bg-[#0a1628] flex items-center justify-center border-2 border-primary/20 rounded-2xl relative overflow-hidden">
-                 <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-30 mix-blend-luminosity grayscale"></div>
-                 <div className="w-32 h-32 rounded-full border border-primary/30 flex items-center justify-center animate-pulse">
-                   <div className="w-24 h-24 rounded-full border border-primary/50 flex items-center justify-center">
-                     <Code className="text-primary/50 w-8 h-8" />
-                   </div>
-                 </div>
+            {/* Animated glow rings behind the photo */}
+            <motion.div
+              animate={{ rotate: 360 }}
+              transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+              className="absolute inset-0 rounded-2xl"
+              style={{ background: "conic-gradient(from 0deg, transparent 70%, rgba(59,130,246,0.6) 80%, transparent 90%)", filter: "blur(8px)", zIndex: 0 }}
+            />
+            <motion.div
+              animate={{ rotate: -360 }}
+              transition={{ duration: 14, repeat: Infinity, ease: "linear" }}
+              className="absolute -inset-1 rounded-2xl"
+              style={{ background: "conic-gradient(from 180deg, transparent 70%, rgba(99,102,241,0.45) 80%, transparent 90%)", filter: "blur(12px)", zIndex: 0 }}
+            />
+
+            <div className="aspect-[4/5] rounded-2xl overflow-hidden relative group z-10" style={{ boxShadow: "0 0 40px rgba(59,130,246,0.25), 0 0 80px rgba(59,130,246,0.1)", border: "1px solid rgba(59,130,246,0.3)" }}>
+              {/* Hover colour overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#050d1a]/70 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500 z-10"></div>
+              {/* Blue tint overlay for cinematic feel */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-blue-900/30 to-indigo-900/10 mix-blend-multiply z-10"></div>
+              <img
+                src={profilePhoto}
+                alt="Agung Dwi Prastyo"
+                className="w-full h-full object-cover object-top scale-100 group-hover:scale-105 transition-transform duration-700 ease-out"
+                data-testid="img-profile-hero"
+              />
+              {/* Bottom name badge */}
+              <div className="absolute bottom-4 left-4 right-4 z-20">
+                <div className="px-4 py-2 rounded-xl text-xs text-blue-300 tracking-widest uppercase font-semibold" style={{ background: "rgba(5,13,26,0.7)", backdropFilter: "blur(10px)", border: "1px solid rgba(59,130,246,0.2)" }}>
+                  Agung Dwi Prastyo
+                </div>
               </div>
             </div>
             
