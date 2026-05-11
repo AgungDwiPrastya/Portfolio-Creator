@@ -166,12 +166,6 @@ export default function Home() {
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
                   data-testid="img-profile-hero"
                 />
-                {/* Bottom name badge */}
-                <div className="absolute bottom-3 left-3 right-3 z-20">
-                  <div className="px-3 py-1.5 rounded-lg text-[10px] text-blue-300 tracking-widest uppercase font-semibold" style={{ background: "rgba(5,13,26,0.75)", backdropFilter: "blur(10px)", border: "1px solid rgba(59,130,246,0.2)" }}>
-                    Agung Dwi Prastyo
-                  </div>
-                </div>
               </div>
             </div>
 
@@ -182,8 +176,8 @@ export default function Home() {
                   <Terminal size={15} />
                 </div>
                 <div>
-                  <p className="text-xs font-bold text-white leading-none">Full Stack</p>
-                  <p className="text-[10px] text-slate-400 mt-0.5">Developer</p>
+                  <p className="text-xs font-bold text-white leading-none">Aspiring</p>
+                  <p className="text-[10px] text-slate-400 mt-0.5">Web Developer</p>
                 </div>
               </div>
               <div className="flex-1 glass-card p-3 rounded-xl flex items-center gap-2">
