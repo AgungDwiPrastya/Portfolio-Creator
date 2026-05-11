@@ -1,0 +1,305 @@
+Create a premium, modern, cinematic personal portfolio website for deployment on Vercel.
+
+The website must be built using:
+
+* HTML
+* CSS
+* Vanilla JavaScript
+
+Do NOT use React or complicated backend systems.
+
+The final project structure must be clean and deployment-ready for Vercel with files such as:
+
+* index.html
+* style.css
+* script.js
+* assets folder for images/icons
+
+The website should feel like a luxury personal brand portfolio with a strong first impression, premium UI/UX, and smooth animations.
+
+========================================
+MAIN OBJECTIVE
+==============
+
+The landing page must instantly attract visitors within the first 5 seconds.
+
+Visitors should immediately understand:
+
+* Who I am
+* What I do
+* My professional background
+* My hybrid skills in IT and Design
+* My experience
+* My strengths and value
+
+The design must feel:
+
+* Premium
+* Elegant
+* Modern
+* Futuristic
+* Professional
+* Creative
+* Clean and easy to navigate
+
+========================================
+PERSONAL INFORMATION
+====================
+
+Name:
+Agung Dwi Prastyo
+
+Background:
+Informatics Engineering Graduate
+
+Professional Identity:
+Hybrid Professional — Program Analyst, Web Developer, and Graphic Designer
+
+========================================
+DESIGN STYLE
+============
+
+Design Inspiration:
+
+* Apple-style elegance
+* Stripe-inspired smooth UI
+* Modern SaaS landing page
+* Premium futuristic portfolio
+
+Visual Style:
+
+* Dark modern UI
+* Deep navy blue background
+* Soft electric blue glow accents
+* Glassmorphism cards
+* Smooth gradients
+* Luxury spacing
+* Cinematic hero section
+* Smooth scrolling effects
+* Interactive hover animations
+
+Typography:
+
+* Large modern typography
+* Strong hierarchy
+* Elegant spacing
+* Highly readable layout
+
+Add:
+
+* Animated glow effects
+* Floating gradient orbs
+* Smooth fade-in animations
+* Premium loading animation
+* Scroll reveal effects
+* Glassmorphism navigation bar
+
+========================================
+NAVIGATION BAR
+==============
+
+Create a sticky transparent navigation bar with glassmorphism effect.
+
+Menu Items:
+
+* Home
+* Experience
+* Skills
+* Contact
+
+Requirements:
+
+* Smooth scrolling navigation
+* Hover underline animation
+* Responsive mobile menu
+* Blur transparency effect
+
+========================================
+HERO SECTION
+============
+
+The hero section must become the strongest visual element of the website.
+
+Requirements:
+
+* Create a cinematic split-screen layout
+* Left side = text content
+* Right side = personal image
+
+Make the name:
+“Agung Dwi Prastyo”
+become extremely large, bold, elegant, and instantly noticeable.
+
+Add:
+
+* Gradient text effects
+* Glow effects
+* Smooth cinematic animations
+* Premium typography
+
+Hero Tagline:
+“Bridging Code and Creativity: Web Developer & Graphic Designer.”
+
+Sub-headline:
+“Informatics Engineering graduate with a sharp eye for design and a strong logical foundation for digital systems.”
+
+Short Description:
+“Informatics Engineering graduate with expertise in combining analytical thinking, system logic, and visual creativity to build meaningful digital experiences.”
+
+CTA Buttons:
+
+* View Projects
+* Contact Me
+
+Add:
+
+* Animated social icons
+* Glassmorphism buttons
+* Hover glow effects
+* Scroll indicator animation
+
+========================================
+ABOUT ME SECTION
+================
+
+Create a storytelling-style About section.
+
+Content:
+
+“My professional journey began in the garment industry, where precision, layout structure, and visual detail became my foundation. Later, I pursued Informatics Engineering to understand how creativity and technology can work together to build impactful digital solutions.
+
+Today, I combine technical problem-solving with creative thinking to deliver experiences that are both functional and visually engaging.”
+
+Design Requirements:
+
+* Split layout
+* Floating cards
+* Timeline accent
+* Smooth reveal animations
+* Premium modern layout
+
+========================================
+SKILLS SECTION
+==============
+
+Create a clean and scannable 3-column skill layout.
+
+1. Development
+
+* HTML
+* CSS
+* JavaScript
+* Python (PCAP Certified)
+* Cisco Networking
+
+2. Creative Design
+
+* CorelDRAW
+* Layout Design
+* Master Pattern Design
+* Color Consulting
+
+3. Soft Skills
+
+* Analytical Thinking (BNSP Certified)
+* Time Management
+* Team Collaboration
+* Communication
+* Problem Solving
+
+Design Requirements:
+
+* Glassmorphism cards
+* Animated hover effects
+* Modern icons
+* Glow accents
+* Smooth transitions
+
+========================================
+EXPERIENCE SECTION
+==================
+
+Create a premium animated vertical timeline.
+
+Experience 1:
+PT Nipsea Paint (2021–2026)
+
+Description:
+“Evolved from machine internship responsibilities into a trusted color consultant helping hundreds of customers discover personalized and aesthetic home color solutions.”
+
+Experience 2:
+PT Regarsport (2020–2022)
+
+Description:
+“Maintained precision for large-scale production pattern layouts with strong attention to detail and workflow consistency.”
+
+Add:
+
+* Premium timeline visuals
+* Scroll reveal animations
+* Glow hover effects
+* Modern card design
+
+========================================
+CERTIFICATIONS SECTION
+======================
+
+Display modern certification cards or badges for:
+
+* BNSP — Program Analyst Certification
+* Cisco — Network Security
+* Python Institute — PCAP Certification
+
+Design:
+
+* Glassmorphism cards
+* Hover lift animations
+* Premium badge styling
+* Clean modern layout
+
+========================================
+CONTACT SECTION
+===============
+
+Create a modern premium contact section.
+
+Contact Links:
+
+WhatsApp:
+https://wa.link/urtz3v
+
+LinkedIn:
+https://www.linkedin.com/in/agung-dwi-prastya-427478270
+
+GitHub:
+https://github.com/AgungDwiPrastya
+
+Email:
+[Agungdwiprastya877@gmail.com](mailto:Agungdwiprastya877@gmail.com)
+
+Requirements:
+
+* Make all contact items clickable
+* Use modern social media icons
+* Add hover glow effects
+* Add smooth animations
+* Create elegant contact cards
+* Responsive layout
+
+Closing Statement:
+“Let’s create meaningful digital experiences through technology and creativity.”
+
+========================================
+ADDITIONAL REQUIREMENTS
+=======================
+
+Ensure the website is:
+
+* Fully responsive
+* Optimized for Vercel deployment
+* Fast loading
+* Cleanly structured
+* Easy to maintain
+* Professional and visually memorable
+
+The final result should feel like a high-end personal portfolio website for a modern creative developer and technology professional.
